@@ -1,0 +1,75 @@
+{
+  "app": {
+    "name": "AuroraDocs",
+    "tagline": "Sistem Manajemen Dokumen Berbasis AI"
+  },
+  "nav": {
+    "dashboard": "Dasbor",
+    "documents": "Dokumen",
+    "aiTools": "Alat AI",
+    "workflows": "Alur Kerja",
+    "settings": "Pengaturan",
+    "logout": "Keluar"
+  },
+  "auth": {
+    "login": "Masuk",
+    "register": "Daftar",
+    "email": "Email",
+    "password": "Kata Sandi",
+    "forgotPassword": "Lupa Kata Sandi?",
+    "rememberMe": "Ingat saya",
+    "loginButton": "Masuk",
+    "registerButton": "Buat Akun",
+    "noAccount": "Belum punya akun?",
+    "haveAccount": "Sudah punya akun?"
+  },
+  "documents": {
+    "title": "Dokumen",
+    "search": "Cari dokumen...",
+    "upload": "Unggah Dokumen",
+    "new": "Dokumen Baru",
+    "filter": "Filter",
+    "sort": "Urutkan",
+    "view": "Lihat",
+    "edit": "Edit",
+    "delete": "Hapus",
+    "share": "Bagikan",
+    "download": "Unduh",
+    "versions": "Versi",
+    "audit": "Jejak Audit",
+    "noDocuments": "Tidak ada dokumen"
+  },
+  "ai": {
+    "generate": "Buat dengan AI",
+    "model": "Model AI",
+    "tone": "Nada",
+    "language": "Bahasa",
+    "length": "Panjang",
+    "creativity": "Kreativitas",
+    "generating": "Membuat...",
+    "summarize": "Ringkas",
+    "translate": "Terjemahkan",
+    "improve": "Perbaiki Tulisan"
+  },
+  "workflow": {
+    "title": "Alur Kerja",
+    "create": "Buat Alur Kerja",
+    "edit": "Edit Alur Kerja",
+    "delete": "Hapus Alur Kerja",
+    "status": "Status",
+    "actions": "Aksi"
+  },
+  "common": {
+    "save": "Simpan",
+    "cancel": "Batal",
+    "close": "Tutup",
+    "confirm": "Konfirmasi",
+    "loading": "Memuat...",
+    "error": "Kesalahan",
+    "success": "Berhasil",
+    "warning": "Peringatan",
+    "info": "Info",
+    "yes": "Ya",
+    "no": "Tidak"
+  }
+}
