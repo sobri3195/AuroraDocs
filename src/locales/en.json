@@ -1,0 +1,75 @@
+{
+  "app": {
+    "name": "AuroraDocs",
+    "tagline": "AI-Powered Document Management System"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "documents": "Documents",
+    "aiTools": "AI Tools",
+    "workflows": "Workflows",
+    "settings": "Settings",
+    "logout": "Logout"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "forgotPassword": "Forgot Password?",
+    "rememberMe": "Remember me",
+    "loginButton": "Sign In",
+    "registerButton": "Create Account",
+    "noAccount": "Don't have an account?",
+    "haveAccount": "Already have an account?"
+  },
+  "documents": {
+    "title": "Documents",
+    "search": "Search documents...",
+    "upload": "Upload Document",
+    "new": "New Document",
+    "filter": "Filter",
+    "sort": "Sort",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "share": "Share",
+    "download": "Download",
+    "versions": "Versions",
+    "audit": "Audit Trail",
+    "noDocuments": "No documents found"
+  },
+  "ai": {
+    "generate": "Generate with AI",
+    "model": "AI Model",
+    "tone": "Tone",
+    "language": "Language",
+    "length": "Length",
+    "creativity": "Creativity",
+    "generating": "Generating...",
+    "summarize": "Summarize",
+    "translate": "Translate",
+    "improve": "Improve Writing"
+  },
+  "workflow": {
+    "title": "Workflows",
+    "create": "Create Workflow",
+    "edit": "Edit Workflow",
+    "delete": "Delete Workflow",
+    "status": "Status",
+    "actions": "Actions"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "confirm": "Confirm",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "warning": "Warning",
+    "info": "Info",
+    "yes": "Yes",
+    "no": "No"
+  }
+}
